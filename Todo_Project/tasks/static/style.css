@@ -1,0 +1,185 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #222;
+}
+
+.container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #273469;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #777;
+}
+
+.add-section,
+.task-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #273469;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button,
+.edit-btn,
+.back-btn {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.add-btn {
+    background: #273469;
+    color: white;
+}
+
+.add-btn:hover {
+    background: #18234d;
+}
+
+.task-card {
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 9px;
+    border-left: 5px solid #e5a000;
+    background: #fafafa;
+}
+
+.task-card.completed {
+    border-left-color: #22a06b;
+    background: #f0faf5;
+}
+
+.task-info h3 {
+    margin-bottom: 8px;
+}
+
+.task-info p {
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.task-info small {
+    display: block;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.status {
+    display: inline-block;
+    padding: 5px 10px;
+    background: #fff0c2;
+    color: #946200;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.completed .status {
+    background: #d7f5e5;
+    color: #187849;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.edit-btn {
+    background: #e6edff;
+    color: #273469;
+}
+
+.complete-btn {
+    background: #22a06b;
+    color: white;
+}
+
+.delete-btn {
+    background: #e54848;
+    color: white;
+}
+
+.back-btn {
+    background: #ddd;
+    color: #222;
+    margin-top: 15px;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 35px;
+    color: #777;
+}
+
+.empty-state h3 {
+    margin-bottom: 10px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 15px auto;
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .add-section,
+    .task-section {
+        padding: 18px;
+    }
+}
